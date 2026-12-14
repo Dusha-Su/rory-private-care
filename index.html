@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <script>
+      (function (l) {
+        if (l.search[1] === "/") {
+          var decoded = l.search
+            .slice(1)
+            .split("&")
+            .map(function (s) {
+              return s.replace(/~and~/g, "&");
+            })
+            .join("?");
+          window.history.replaceState(null, "", l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1a120e" />
+    <title>Rory · Texas CNA · Private care in San Antonio</title>
+    <meta
+      name="description"
+      content="Rory is a Texas CNA. He provides private in-home care on the north side of San Antonio and in the Hill Country. Call (210) 792-5560."
+    />
+    <meta property="og:title" content="Rory · Texas CNA · North San Antonio and the Hill Country" />
+    <meta
+      property="og:description"
+      content="He looks after your parent at home. Texas CNA. Direct hire, day or night. Call (210) 792-5560."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="%BASE_URL%og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rory · Texas CNA · North San Antonio and the Hill Country" />
+    <meta
+      name="twitter:description"
+      content="He looks after your parent at home. Texas CNA. Direct hire, day or night. Call (210) 792-5560."
+    />
+    <meta name="twitter:image" content="%BASE_URL%og.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@340;460;560&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
